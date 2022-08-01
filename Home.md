@@ -10,9 +10,19 @@ DB : ACCESS DB
 
 #PAGE구성
 Page 구성은 크게 3부분으로 오늘, 이번주, 이번 달 페이지로 구성돼 있습니다.
+Main Frame으로 구성 한 뒤 그 안에 To Do List, Week List, Calendar List 페이지를 붙이는 식으로 진행
 
-## MainPage(오늘 할 일)
+## MainFrame
 
+
+## To Do List(오늘 할 일)
+![TodayListPage](https://user-images.githubusercontent.com/44600628/182164121-9f015f09-6e39-46a2-b1f8-3f5a0985ebb8.png)
+
+ - 각 이슈별로 User Control로 제작
+ - **완료** 버튼을 위해 해당 할일을 완료처리
+ - **수정** 버튼을 통해 해당 할일을 수정하는 서브페이지 구성
+ - **삭제** 버튼을 통해 해당 할일을 DB에서 삭제
+ - **일정추가**버튼으로 해야 할일 추가
 
 ## Week List(이번주 할 일)
 ## Calendar List(이번 달 할 일)
