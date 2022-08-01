@@ -13,7 +13,11 @@ Page 구성은 크게 3부분으로 오늘, 이번주, 이번 달 페이지로 �
 Main Frame으로 구성 한 뒤 그 안에 To Do List, Week List, Calendar List 페이지를 붙이는 식으로 진행
 
 ## MainFrame
+![image](https://user-images.githubusercontent.com/44600628/182165886-1ad5801a-ab98-44a2-9f7e-817871f9ac85.png)
 
+ - **일정추가**버튼으로 해야 할일 추가
+ - 페이지 선택하는 탭은 **Radio Button**을 통해 구현
+ - 타이틀 바는 **최소화**, **최대화(노말화)**, **닫기** 버튼으로 구성
 
 ## To Do List(오늘 할 일)
 ![TodayListPage](https://user-images.githubusercontent.com/44600628/182164121-9f015f09-6e39-46a2-b1f8-3f5a0985ebb8.png)
@@ -22,9 +26,11 @@ Main Frame으로 구성 한 뒤 그 안에 To Do List, Week List, Calendar List 
  - **완료** 버튼을 위해 해당 할일을 완료처리
  - **수정** 버튼을 통해 해당 할일을 수정하는 서브페이지 구성
  - **삭제** 버튼을 통해 해당 할일을 DB에서 삭제
- - **일정추가**버튼으로 해야 할일 추가
+
 
 ## Week List(이번주 할 일)
+
+
 ## Calendar List(이번 달 할 일)
 
 
