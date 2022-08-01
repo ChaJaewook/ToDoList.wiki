@@ -41,4 +41,12 @@ Main Frame으로 구성 한 뒤 그 안에 To Do List, Week List, Calendar List 
  - 달력 옆 버튼을 통해 **달마다 조회** 가능
  - 해당 할일에 **Context Menu**를 통해 할 일 추가, 수정, 삭제 가능
 
+# SubPage
+
+## 할 일 추가페이지(Sub)
+![AddPage](https://user-images.githubusercontent.com/44600628/182168510-22837df6-80cf-44ea-af55-9ae2c43cf4a5.png)
+
+## 수정 페이지(Sub)
+![ModPage](https://user-images.githubusercontent.com/44600628/182168519-51c4fbd7-60d6-41ac-ba2f-19a1002775a4.png)
+ - 할 일 추가, 수정기능 페이지는 하나의 Sub Form을 기반으로 인자에 따라 구분
 
