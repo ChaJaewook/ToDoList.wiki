@@ -8,7 +8,7 @@ C#의 WPF를 이용한 제 연습용 프로젝트입니다.
 패턴 : MVVM
 DB : ACCESS DB
 
-#PAGE구성
+# PAGE구성
 Page 구성은 크게 3부분으로 오늘, 이번주, 이번 달 페이지로 구성돼 있습니다.
 Main Frame으로 구성 한 뒤 그 안에 To Do List, Week List, Calendar List 페이지를 붙이는 식으로 진행
 
@@ -35,7 +35,10 @@ Main Frame으로 구성 한 뒤 그 안에 To Do List, Week List, Calendar List 
  - **체크 박스**로 **완료** 버튼을 통해 일괄처리
 
 ## Calendar List(이번 달 할 일)
+![CalendarListPage](https://user-images.githubusercontent.com/44600628/182167569-f5b27d32-01ea-47c1-9e3a-6c80d884eac7.png)
 
-
+ - **달력구성**을 통한 해야할 일 리스트업
+ - 달력 옆 버튼을 통해 **달마다 조회** 가능
+ - 해당 할일에 **Context Menu**를 통해 할 일 추가, 수정, 삭제 가능
 
 
