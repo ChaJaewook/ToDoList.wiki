@@ -29,7 +29,10 @@ Main Frame으로 구성 한 뒤 그 안에 To Do List, Week List, Calendar List 
 
 
 ## Week List(이번주 할 일)
+![WeekListPage](https://user-images.githubusercontent.com/44600628/182166777-6ed9e636-2c83-405e-9cea-d48e69d21c58.png)
 
+ - 주 별로 해야 할일 리스트업(ex 첫째 주, 둘째 주...)
+ - **체크 박스**로 **완료** 버튼을 통해 일괄처리
 
 ## Calendar List(이번 달 할 일)
 
